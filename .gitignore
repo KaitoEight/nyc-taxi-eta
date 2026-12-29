@@ -1,0 +1,42 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+catboost_info/
+
+# data: the raw files and the modelling file are too large for GitHub (see README)
+data/*.parquet
+data/nyc_taxi_model_ready.csv
+data/download.log
+reference/taxi_zones.zip
+
+# results: keep the tables and the report's charts only
+artifacts/*
+!artifacts/tables/
+!artifacts/report_figs/
+
+# coursework documents, slides and working notes are not part of the code
+*.docx
+*.pptx
+*.pdf
+slide*
+PROMPT_*.md
+tools/build_report.py
+tools/build_slides.py
+tools/build_aciids_slides.py
+tools/build_architecture_figure.py
+tools/generate_slide_assets.py
+
+# earlier versions
+notebooks/archive_two_task_version.ipynb
+Training_Phase_Updated_khanhvibecoding.ipynb
+tools/build_notebook.py
+tools/build_simple_notebook.py
+tools/export_simple_dataset.py
+temp.py
+inspect_data.py
+run_all.sh
+notebooks/appendix_full_pipeline.ipynb
+artifacts/report_figs/error_by_hour_and_length.png
+artifacts/report_figs/prediction_interval.png

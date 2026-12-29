@@ -1,0 +1,11 @@
+feature_set,n_features,model,test_MAE
+calendar,16,XGBoost,8.846430175594369
+calendar,16,Ridge,9.028572982592463
++ trip metadata,23,XGBoost,7.533686838406443
++ trip metadata,23,Ridge,7.954498670850317
++ geography,38,XGBoost,3.7248375404376586
++ geography,38,Ridge,5.11284911107409
++ historical encodings,45,XGBoost,3.7007056028229792
++ historical encodings,45,Ridge,4.364644216146191
++ route distance,47,XGBoost,3.166004025061488
++ route distance,47,Ridge,4.039149533533374

@@ -1,0 +1,4 @@
+quoted,kept_%,mean_quote_min
+point prediction (tuned model),43.21836666666667,15.900685940769037
+median quantile model (tau=0.5),43.39223333333334,15.823358869472816
+90th percentile model (tau=0.9),85.81309999999999,21.217755920291847

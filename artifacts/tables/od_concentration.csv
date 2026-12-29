@@ -1,0 +1,5 @@
+metric,value
+n_pairs_observed,60855.0
+gini,0.9608941465441346
+share_top_100_pairs,0.18231214872792154
+share_top_1pct_pairs,0.5519941291402242
